@@ -4,7 +4,6 @@ In case of Windows platform, you have to define the resolution in config.ini :
 ```
 screenWidth=854
 screenHeight=480
-screenDepth=16
 ```
 
 # Simplermenu_plus screens
@@ -118,7 +117,7 @@ Text Alignment:
 | `theme_grid_img_system_bg_h` | System | Optional | Scale grid item background to height value. |
 | `theme_grid_img_system_w` | System | Mandatory | Scale grid item system image (from [SYSTEM].path) to width value. |
 | `theme_grid_img_system_h` | System | Mandatory | Scale grid item system image (from [SYSTEM].path) to height value.  |
-| `theme_grid_img_system_x` | System | System | Grid item system image X offset inside (start_x + increment_col). |
-| `theme_grid_img_system_y` | System | System | Grid item system image Y offset inside (start_y + increment_row). |
-| `theme_grid_text_system_x` | System | System | Grid item system text X position inside (start_x + increment_col). |
-| `theme_grid_text_system_y` | System | System | Grid item system text Y position inside (start_y + increment_row). |
+| `theme_grid_img_system_x` | System | Mandatory | Grid item system image X offset inside (start_x + increment_col). |
+| `theme_grid_img_system_y` | System | Mandatory | Grid item system image Y offset inside (start_y + increment_row). |
+| `theme_grid_text_system_x` | System | Mandatory | Grid item system text X position inside (start_x + increment_col). |
+| `theme_grid_text_system_y` | System | Mandatory | Grid item system text Y position inside (start_y + increment_row). |
