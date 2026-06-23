@@ -40,6 +40,8 @@ General contains all styles settings for the theme (values can be overridden dep
 
 Some key are optional. When key is not defined, the feature is not enabled.
 
+**Use font supporting UTF-8 Encoding (Chinese and Vietnamese character support at least!**
+
 Text Alignment:
 - 0: Left (text start at X)
 - 1: Center (text center at X)
