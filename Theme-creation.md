@@ -40,9 +40,13 @@ General contains all styles settings for the theme (values can be overridden dep
 
 Some key are optional. When key is not defined, the feature is not enabled.
 
+Text Alignment:
+- 0: Left (text start at X)
+- 1: Center (text center at X)
+- 2: Right (text ends at X)
+
 | Key Name | View | Mandatory/Optional | Description |
 |----------|------|--------------------|-------------|
-| `is_grid` | System | Optional | Enables grid view when set to `on`. |
 | `items_font_color` | Settings | Mandatory | Font color for items in settings mode. |
 | `selected_item_font_color` | Settings | Mandatory | Font color for the selected item in settings mode. |
 | `rom_items_font_color` | ROM List | Mandatory | Font color for items in the ROM/game list. |
@@ -62,72 +66,57 @@ Some key are optional. When key is not defined, the feature is not enabled.
 | `batt_5` | Battery | Mandatory | Battery icon for ~100%. |
 | `batt_charging` | Battery | Mandatory | Battery icon displayed while charging. |
 | `display_game_count` | System | Mandatory | Shows game count in the selected system if value is set to 1. |
-| `game_count_font` | Game Count | Optional | Font used to display game count. |
-| `game_count_font_size` | Game Count | Optional | Font size of game count display. |
-| `game_count_font_color` | Game Count | Optional | Font color of game count display. |
-| `game_count_x` | Game Count | Optional | X position of game count. |
-| `game_count_y` | Game Count | Optional | Y position of game count. |
-| `game_count_alignment` | Game Count | Optional | Alignment of game count text. |
-| `textX_font` | Text | Optional | Font used for generic text fields (`text1`, `text2`). |
-| `game_list_alignment` | Game List | Optional | Alignment of items in the game list. |
-| `game_list_x` | Game List | Optional | X position of the game list. |
-| `game_list_y` | Game List | Optional | Y position of the game list. |
-| `game_list_w` | Game List | Optional | Width of the game list area. |
-| `game_list_bg_item` | Game List | Optional | Background image for list items. |
-| `game_list_bg_item_selected` | Game List | Optional | Background image for selected item. |
-| `game_list_bg_item_w` | Game List | Optional | Width of list item background. |
-| `game_list_bg_item_h` | Game List | Optional | Height of list item background. |
-| `transparent_shading` | Game List | Optional | Enables transparent shading. |
-| `items` | Game List | Optional | Number of visible items. |
-| `items_separation` | Game List | Optional | Spacing between items. |
-| `art_x` | Game Art | Optional | X position of game artwork. |
-| `art_y` | Game Art | Optional | Y position of game artwork. |
-| `art_max_w` | Game Art | Optional | Maximum artwork width. |
-| `art_max_h` | Game Art | Optional | Maximum artwork height. |
-| `art_text_font_size` | Game Art | Optional | Font size for artwork text. |
-| `system_w` | System | Optional | Width of system image. |
-| `system_h` | System | Optional | Height of system image. |
-| `system_x` | System | Optional | X position of system image. |
-| `system_y` | System | Optional | Y position of system image. |
-| `text1_font_size` | Section Title | Optional | Font size of section name. |
-| `text1_x` | Section Title | Optional | X position of section name. |
-| `text1_y` | Section Title | Optional | Y position of section name. |
-| `text1_alignment` | Section Title | Optional | Alignment of section title. |
-| `text2_font_size` | Pagination | Optional | Font size of page counter. |
-| `text2_x` | Pagination | Optional | X position of page counter. |
-| `text2_y` | Pagination | Optional | Y position of page counter. |
-| `text2_alignment` | Pagination | Optional | Alignment of pagination text. |
-| `fullscreen_footer_on_top` | Fullscreen | Optional | Moves footer to top if enabled. |
-| `game_list_position_in_full` | Fullscreen | Optional | Game list position in fullscreen mode. |
-| `items_in_fullscreen_mode` | Fullscreen | Optional | Number of items in fullscreen view. |
-| `colorful_fullscreen_menu` | Fullscreen | Optional | Enables colored fullscreen background. |
-| `favorite_indicator` | Misc | Optional | Icon for favorite games. |
-| `display_section_group_name` | Misc | Optional | Displays section group name. |
-| `section_groups_folder` | Misc | Optional | Folder for section groups. |
-| `settings_item_size` | Settings | Optional | Size of settings items. |
-| `settings_title_size` | Settings | Optional | Size of settings titles. |
-| `settings_item_start_x` | Settings | Optional | X start position for settings items. |
-| `settings_item_start_y` | Settings | Optional | Y start position for settings items. |
-| `settings_item_step_y` | Settings | Optional | Vertical spacing between settings items. |
-| `settings_item_per_page` | Settings | Optional | Items per settings page. |
-| `theme_grid_col_count` | Grid | Optional | Number of columns in grid mode. |
-| `theme_grid_row_count` | Grid | Optional | Number of rows in grid mode. |
-| `theme_grid_text_system_color` | Grid | Optional | Text color in grid mode. |
-| `theme_grid_img_system_background` | Grid | Optional | Background image in grid mode. |
-| `theme_grid_text_system_font_path` | Grid | Optional | Font for grid labels. |
-| `theme_grid_text_system_font_size` | Grid | Optional | Font size for grid labels. |
-| `theme_grid_text_system_color_selected` | Grid | Optional | Color for selected grid item. |
-| `theme_grid_img_system_w` | Grid | Optional | Grid image width. |
-| `theme_grid_img_system_h` | Grid | Optional | Grid image height. |
-| `theme_grid_img_system_start_x` | Grid | Optional | Grid start X position. |
-| `theme_grid_img_system_start_y` | Grid | Optional | Grid start Y position. |
-| `theme_grid_img_system_increment_col` | Grid | Optional | Column spacing. |
-| `theme_grid_img_system_increment_row` | Grid | Optional | Row spacing. |
-| `theme_grid_img_system_bg` | Grid | Optional | Grid item background. |
-| `theme_grid_img_system_bg_selected` | Grid | Optional | Selected grid item background. |
-| `theme_grid_img_system_bg_w` | Grid | Optional | Grid background width. |
-| `theme_grid_img_system_bg_h` | Grid | Optional | Grid background height. |
-| `theme_grid_img_system_x` | Grid | Optional | Grid image X offset. |
-| `theme_grid_img_system_y` | Grid | Optional | Grid image Y offset. |
-| `theme_grid_text_system_x` | Grid | Optional | Grid text X position. |
-| `theme_grid_text_system_y` | Grid | Optional | Grid text Y position. |
+| `game_count_font_color` | System | Optional | Font color of game count display. |
+| `game_count_x` | System | Optional | X position of game count. |
+| `game_count_y` | System | Optional | Y position of game count. |
+| `game_count_alignment` | System | Optional | Alignment of game count text. |
+| `game_list_x` | Rom List | Mandatory | Start X position of the game list. |
+| `game_list_y` | Rom List | Mandatory | Start Y position of the game list. |
+| `game_list_w` | Rom List | Mandatory | Maximum width of the rom name. If rom name exceed, then the text is scrolling. |
+| `items` | Rom List | Mandatory | Number of games per page in the list. |
+| `items_separation` | Rom List | Mandatory | Vertical spacing between each game in the list. |
+| `game_list_bg_item` | Rom List | Optional | Background image for each rom. If not set, no background image behind rom name. |
+| `game_list_bg_item_selected` | Rom List | Optional | Background image for selected rom. If not set, no background image behind rom name. |
+| `game_list_bg_item_w` | Rom List | Optional | Scale to width value of the rom background.  |
+| `game_list_bg_item_h` | Rom List | Optional | Scale to height of the rom background. |
+| `art_x` | Rom List | Mandatory | X position of game artwork. |
+| `art_y` | Rom List | Mandatory | Y position of game artwork. |
+| `art_max_w` | Rom List | Mandatory | Scale artwork image to width value. |
+| `art_max_h` | Rom List | Mandatory | Scale artwork image to height value. |
+| `art_text_x ` | Rom List | Optional | Display alias rom name at X position. If not set, the rom name is not displayed |
+| `art_text_y` | Rom List | Optional | Display alias rom name at Y position. If not set, the rom name is not displayed |
+| `text1_x` | Rom List | Mandatory | X position of th current System name. |
+| `text1_y` | Rom List | Mandatory | Y position of the current System name. |
+| `text1_alignment` | Rom List | Mandatory | Alignment of the current System name.  |
+| `text2_x` | Rom List & Settings | Mandatory | X position of page counter in RomList and Settings. |
+| `text2_y` | Rom List & Settings | Mandatory | Y position of page counter in RomList and Settings. |
+| `text2_alignment` | Rom List & Settings | Mandatory | Alignment of page counter text in RomList and Settings. |
+| `favorite_indicator` | Rom List | Mandatory | Icon for favorite game displayed at ART_X and ART_Y position. Depends on icon_scale value. |
+| `settings_item_size` | Settings | Mandatory | Size of settings items. |
+| `settings_title_size` | Settings | Mandatory | Size of settings title. |
+| `settings_item_start_x` | Settings | Mandatory | X start position for settings items. |
+| `settings_item_start_y` | Settings | Mandatory | Y start position for settings items. |
+| `settings_item_step_y` | Settings | Mandatory | Vertical spacing between settings items. |
+| `settings_item_per_page` | Settings | Mandatory | Items per settings page. |
+| `is_grid` | System | Optional | Enables grid view when set to `on`. When set to 'on', the below parameters are used |
+| `theme_grid_col_count` | System | Mandatory | Number of columns in grid mode. |
+| `theme_grid_row_count` | System | Mandatory | Number of rows in grid mode. |
+| `theme_grid_img_system_background` | System | Optional | Background image of the System view. If not set, background is set to solid black. |
+| `theme_grid_text_system_font_path` | System | Mandatory | Font for grid labels. |
+| `theme_grid_text_system_font_size` | System | Mandatory | Font size for grid labels. |
+| `theme_grid_text_system_color` | System | Mandatory | Text color of grid labels. |
+| `theme_grid_text_system_color_selected` | System | Mandatory | Text color for selected grid item. |
+| `theme_grid_img_system_start_x` | System | Mandatory | Start grid item at X position. |
+| `theme_grid_img_system_start_y` | System | Mandatory | Start grid item at Y position. |
+| `theme_grid_img_system_increment_col` | System | Mandatory | Column spacing. |
+| `theme_grid_img_system_increment_row` | System | Mandatory | Row spacing. |
+| `theme_grid_img_system_bg` | System | Optional | Grid item background. If not set, no background for each system is used. |
+| `theme_grid_img_system_bg_selected` | System | Optional | Selected grid item background. If not set, no background for each system is used. |
+| `theme_grid_img_system_bg_w` | System | Optional | Scale grid item background to width value. |
+| `theme_grid_img_system_bg_h` | System | Optional | Scale grid item background to height value. |
+| `theme_grid_img_system_w` | System | Mandatory | Scale grid item system image (from [SYSTEM].path) to width value. |
+| `theme_grid_img_system_h` | System | Mandatory | Scale grid item system image (from [SYSTEM].path) to height value.  |
+| `theme_grid_img_system_x` | Grid | System | Grid item system image X offset inside (start_x + increment_col). |
+| `theme_grid_img_system_y` | Grid | System | Grid item system image Y offset inside (start_y + increment_row). |
+| `theme_grid_text_system_x` | Grid | System | Grid item system text X position inside (start_x + increment_col). |
+| `theme_grid_text_system_y` | Grid | System | Grid item system text Y position inside (start_y + increment_row). |
