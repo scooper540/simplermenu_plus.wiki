@@ -75,6 +75,8 @@ Text Alignment:
 | `game_list_x` | Rom List | Mandatory | Start X position of the game list. |
 | `game_list_y` | Rom List | Mandatory | Start Y position of the game list. |
 | `game_list_w` | Rom List | Mandatory | Maximum width of the rom name. If rom name exceed, then the text is scrolling. |
+| `game_list_text_item_offset_x` | Rom List | Mandatory | Add this offset pixel when drawing text item. Usefull in conjuction of background image |
+| `game_list_text_item_offset_y` | Rom List | Mandatory | Add this offset pixel when drawing text item. Usefull in conjuction of background image |
 | `items` | Rom List | Mandatory | Number of games per page in the list. |
 | `items_separation` | Rom List | Mandatory | Vertical spacing between each game in the list. |
 | `game_list_bg_item` | Rom List | Optional | Background image for each rom. If not set, no background image behind rom name. |
