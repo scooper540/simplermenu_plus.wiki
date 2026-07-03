@@ -57,9 +57,10 @@ Text Alignment:
 | `settings_background` | Settings | Mandatory | Background image for settings screens. |
 | `font` | Global | Mandatory | Main font used throughout the theme. |
 | `font_size` | Global | Mandatory | Main font size. |
-| `icon_scale` | Global | Mandatory | Scale factor applied to favorite and battery pictures. Useful to override per resolution |
 | `batt_x` | Battery | Mandatory | X position of the battery icon. |
 | `batt_y` | Battery | Mandatory | Y position of the battery icon. |
+| `batt_w` | Battery | Mandatory | Width to scale the icon. |
+| `batt_h` | Battery | Mandatory | Height to scale the icon |
 | `batt_1` | Battery | Mandatory | Battery icon for low charge (~20%). |
 | `batt_2` | Battery | Mandatory | Battery icon for ~40%. |
 | `batt_3` | Battery | Mandatory | Battery icon for ~60%. |
@@ -93,6 +94,8 @@ Text Alignment:
 | `text2_y` | Rom List & Settings | Mandatory | Y position of page counter in RomList and Settings. |
 | `text2_alignment` | Rom List & Settings | Mandatory | Alignment of page counter text in RomList and Settings. |
 | `favorite_indicator` | Rom List | Mandatory | Icon for favorite game displayed at ART_X and ART_Y position. Depends on icon_scale value. |
+| `favorite_indicator_w` | Rom List | Mandatory | scale favorite icon to width |
+| `favorite_indicator_h` | Rom List | Mandatory | scale favorite icon to height |
 | `settings_item_size` | Settings | Mandatory | Size of settings items. |
 | `settings_title_size` | Settings | Mandatory | Size of settings title. |
 | `settings_item_start_x` | Settings | Mandatory | X start position for settings items. |
