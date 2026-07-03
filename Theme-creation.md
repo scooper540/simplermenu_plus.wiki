@@ -25,6 +25,13 @@ Theme.ini contains the following categories:
 - [__SYSTEM_NAME__] : Each system found by systems.json during Rom List generation is searched on this category during in System View
 - [SECTION_SECTIONNAME] : Each section found in sections.json must have his category in theme.ini prepend by SECTION_ Example: [SECTION_ALL]
 
+Sections.json contains a list of nodes with following attributes:
+- name: name of the section -> used to match in theme.ini (see below)
+- action:
+  - SYSTEMS -> All systems
+  - SYSTEMS-CATEGORY -> Filter system by CATEGORY from systems.json
+  - ROMLIST-SYSTEM -> Display ROMLIST screen for SYSTEM
+  - MENU-TOPIC -> Display MENU screen for TOPIC
 
 ## Content of [SECTION_ALL]
 Example:
