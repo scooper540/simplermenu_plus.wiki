@@ -126,3 +126,24 @@ Text Alignment:
 | `theme_grid_img_system_y` | System | Mandatory | Grid item system image Y offset inside (start_y + increment_row). |
 | `theme_grid_text_system_x` | System | Mandatory | Grid item system text X position inside (start_x + increment_col). |
 | `theme_grid_text_system_y` | System | Mandatory | Grid item system text Y position inside (start_y + increment_row). |
+| `section_grid_col_count` | System | Mandatory | Number of columns in section mode. |
+| `section_grid_row_count` | System | Mandatory | Number of rows in section mode. |
+| `section_grid_img_system_background` | System | Optional | Background image of the section view. If not set, background is set to solid black. |
+| `section_grid_text_system_font_path` | System | Mandatory | Font for section labels. |
+| `section_grid_text_system_font_size` | System | Mandatory | Font size for section labels. |
+| `section_grid_text_system_color` | System | Mandatory | Text color of section labels. |
+| `section_grid_text_system_color_selected` | System | Mandatory | Text color for selected section item. |
+| `section_grid_img_system_start_x` | System | Mandatory | Start section item at X position. |
+| `section_grid_img_system_start_y` | System | Mandatory | Start section item at Y position. |
+| `section_grid_img_system_increment_col` | System | Mandatory | Column spacing. |
+| `section_grid_img_system_increment_row` | System | Mandatory | Row spacing. |
+| `section_grid_img_system_bg` | System | Optional | section item background. If not set, no background for each section is used. |
+| `section_grid_img_system_bg_selected` | System | Optional | Selected section item background. If not set, no background for each section is used. |
+| `section_grid_img_system_bg_w` | System | Optional | Scale section item background to width value. |
+| `section_grid_img_system_bg_h` | System | Optional | Scale section item background to height value. |
+| `section_grid_img_system_w` | System | Mandatory | Scale grid item section image (from [SECTION_sectionname].path) to width value. |
+| `section_grid_img_system_h` | System | Mandatory | Scale grid item section image (from [SECTION_sectionname].path) to height value.  |
+| `section_grid_img_system_x` | System | Mandatory | Grid item section image X offset inside (start_x + increment_col). |
+| `section_grid_img_system_y` | System | Mandatory | Grid item section image Y offset inside (start_y + increment_row). |
+| `section_grid_text_system_x` | System | Mandatory | Grid item section text X position inside (start_x + increment_col). |
+| `section_grid_text_system_y` | System | Mandatory | Grid item section text Y position inside (start_y + increment_row). |
