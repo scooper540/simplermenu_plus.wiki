@@ -35,8 +35,11 @@ logo = resources/apps.png
 ```
 name : Displayed in Section view
 
-logo : Relative path to picture to be displayed
+logo : Relative path to picture to be displayed (selected and unselected)
 
+OR
+
+logo_selected / logo_unselected : Relative path to picture to be displayed (selected or unselected) -> this is useful in case of same background image for all sections
 
 ## Content of [__SYSTEM_NAME__]
 Example:
@@ -48,6 +51,10 @@ logo = resources/apps.png
 name : Displayed in Grid mode
 
 logo : Relative path to picture to be displayed (in Normal mode the picture is stretched to full screen)
+
+OR
+
+logo_selected / logo_unselected : Relative path to picture to be displayed (selected or unselected) -> this is useful in case of same background image for all systems
 
 ## Content of [GENERAL]
 General contains all styles settings for the theme (values can be overridden depending of screen resolution).
