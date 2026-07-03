@@ -32,6 +32,9 @@ Example:
 [SECTION_ALL]
 name = All games
 logo = resources/apps.png
+or
+logo_unselected = resources/general/ic-favorite-n.png
+logo_selected = resources/general/ic-favorite-f.png
 ```
 name : Displayed in Section view
 
@@ -47,6 +50,9 @@ Example:
 [APPS]
 name = Apps
 logo = resources/apps.png
+OR
+logo_unselected = resources/general/ic-favorite-n.png
+logo_selected = resources/general/ic-favorite-f.png
 ```
 name : Displayed in Grid mode
 
