@@ -135,6 +135,12 @@ Text Alignment:
 | `favorite_indicator_h` | Rom List | Mandatory | scale favorite icon to height |
 | `settings_item_size` | Settings | Mandatory | Size of settings items. |
 | `settings_title_size` | Settings | Mandatory | Size of settings title. |
+| `settings_title_x` | Settings | Mandatory | X position of settings title. |
+| `settings_title_y` | Settings | Mandatory | Y position of settings title. |
+| `settings_title_alignement` | Settings | Mandatory | Setting title text alignment. |
+| `settings_title_color` | Settings | Mandatory | Setting title text color. |
+| `settings_item_value_x_offset` | Settings | Mandatory | X Offset of setting value added to settings_item_start_x. |
+| `settings_item_value_text_alignement` | Settings | Mandatory | Setting value text alignment. |
 | `settings_item_start_x` | Settings | Mandatory | X start position for settings items. |
 | `settings_item_start_y` | Settings | Mandatory | Y start position for settings items. |
 | `settings_item_step_y` | Settings | Mandatory | Vertical spacing between settings items. |
