@@ -87,7 +87,8 @@ Text Alignment:
 | `selected_item_font_color` | Settings | Mandatory | Font color for the selected item in settings mode. |
 | `rom_items_font_color` | ROM List | Mandatory | Font color for items in the ROM/game list. |
 | `rom_selected_item_font_color` | ROM List | Mandatory | Font color for the selected item in the ROM/game list. |
-| `background` | ROM List| Mandatory | Path to the ROM List background image. |
+| `background` | ROM List | Mandatory | Path to the ROM List background image. |
+| `help_file` | Settings | Mandatory | Path to the Help image to display in settings menu. |
 | `settings_font` | Settings | Mandatory | Font used in settings screens. |
 | `settings_background` | Settings | Mandatory | Background image for settings screens. |
 | `font` | Global | Mandatory | Main font used throughout the theme. |
